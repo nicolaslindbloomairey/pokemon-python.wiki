@@ -23,7 +23,7 @@ IVs: W HP / U Spe\
 \- Move1\
 \- Move2\
 \- Move3\
-- Move4
+\- Move4
 
 
 
